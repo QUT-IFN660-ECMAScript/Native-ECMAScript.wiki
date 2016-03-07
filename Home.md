@@ -15,7 +15,7 @@ in windows you can build with gcc with tools such as
 any kind of IDE will be fine as we are using gcc to build
 
 some recommendations would be
-- (CLion)[https://www.jetbrains.com/clion/]
+- [CLion](https://www.jetbrains.com/clion/)
 - Code blocks
 
 #Test framework
