@@ -1,3 +1,7 @@
+#Dependencies
+- flex
+- bison
+
 #Language
 
 we're using lex code for the scanner and C/C++ for our entire project
