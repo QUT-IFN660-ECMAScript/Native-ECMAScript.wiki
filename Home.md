@@ -1,3 +1,5 @@
+[![Build Status](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript.svg?branch=master)](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript)
+
 #Dependencies
 - flex
 - bison
@@ -28,4 +30,4 @@ some recommendations would be
 
 #Continuous Integration
 
-travis ci
+[travis ci](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript)
