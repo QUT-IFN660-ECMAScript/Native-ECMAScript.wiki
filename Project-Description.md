@@ -31,3 +31,10 @@ some recommendations would be
 #Continuous Integration
 
 [travis ci](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript)
+
+#References
+
+http://www.ecma-international.org/ecma-262/6.0
+
+http://www.antlr3.org/grammar/1206736738015/JavaScript.g
+
