@@ -35,6 +35,5 @@ some recommendations would be
 #References
 
 http://www.ecma-international.org/ecma-262/6.0
-
 http://www.antlr3.org/grammar/1206736738015/JavaScript.g
 
