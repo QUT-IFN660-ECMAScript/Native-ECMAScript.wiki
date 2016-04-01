@@ -24,6 +24,28 @@ some recommendations would be
 - [CLion](https://www.jetbrains.com/clion/)
 - Code blocks
 
+#Testing Guidlines
+##Create Tests (js files)
+>TDD Development acceptance criteria:
+
+1. Please put your test files in tests/lex/test
+2. Expected output in tests/lex/assert
+3. Create at least 2 test cases
+4. Each test must include at least 2 not yet tested language features / tokens
+5. 1 small test case (2-5 lines), 
+6. 1 large test case (at least 10 lines)
+7. Test js files must be valid (try running in browser console)
+
+##Extend Grammar
+
+>Extend grammar.l and grammar.y if needed, test_lex.c as well so that it can parse your own tests
+
+>TDD Development acceptance criteria:
+
+1. Main program must still build
+2. Test_lex must still build
+3. Tests must pass "make test"
+
 #Test framework
 
 ?
