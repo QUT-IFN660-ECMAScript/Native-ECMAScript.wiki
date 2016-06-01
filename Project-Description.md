@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript.svg?branch=master)](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript)
+[![Build Status](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript.svg?branch=develop)](https://travis-ci.org/QUT-IFN660-ECMAScript/Native-ECMAScript)
 
 #Dependencies
 - flex
